@@ -6,4 +6,4 @@
 # out of version control (size, copyright)
 /*.pdf
 !/testdata/*.pdf
-internal/review/was-eg-president-text.txt
+internal/review/reference-text.txt
