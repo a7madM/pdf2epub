@@ -1,0 +1,9 @@
+*.epub
+/pdf2epub
+.DS_Store
+
+# real books dropped in for local testing aren't fixtures — keep them
+# out of version control (size, copyright)
+/*.pdf
+!/testdata/*.pdf
+internal/review/was-eg-president-text.txt
