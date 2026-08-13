@@ -1,5 +1,7 @@
 # pdf2epub
 
+![pdf2epub](.github/social-preview.png)
+
 Converts a scanned (image-only) PDF into a reflowable EPUB that renders
 properly on Kindle, by rasterizing each page, running OCR, cleaning up the
 extracted text, and assembling the result into an EPUB.
